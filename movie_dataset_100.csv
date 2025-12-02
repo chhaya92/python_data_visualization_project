@@ -1,0 +1,101 @@
+Movie,Genre,Rating,Year,Duration,Votes
+The Dark Knight,Animation,9.2,2005,148,1082767
+Inception,Adventure,7.8,2016,105,1275725
+Interstellar,Comedy,9.0,2004,150,720827
+Avengers,Sci-Fi,6.3,2014,138,495988
+Titanic,Comedy,7.1,2013,167,804583
+Avatar,Drama,5.1,1989,147,722408
+Joker,Adventure,8.7,2000,126,715365
+Frozen,Sci-Fi,7.0,2007,155,283652
+Toy Story,Thriller,7.6,2018,174,1372793
+The Matrix,Action,6.8,2002,124,1333288
+The Lion King,Sci-Fi,6.2,1998,120,1155074
+Gladiator,Adventure,6.2,2008,113,952769
+Shrek,Sci-Fi,5.6,1986,137,737552
+Jurassic Park,Adventure,5.8,2017,179,65558
+Spider-Man,Sci-Fi,9.2,2001,154,1054861
+Iron Man,Action,5.5,2013,158,581599
+Black Panther,Animation,9.2,2020,88,442004
+The Godfather,Drama,7.2,1988,167,131015
+The Shawshank Redemption,Adventure,6.9,2000,104,498042
+Pulp Fiction,Drama,6.8,2020,110,273261
+Finding Nemo,Sci-Fi,6.4,2007,117,273933
+Up,Adventure,8.9,2006,146,447815
+Coco,Adventure,9.2,2021,152,509426
+Moana,Drama,8.6,2022,108,171612
+Harry Potter,Sci-Fi,5.4,1987,139,1015007
+Star Wars,Thriller,7.9,2006,84,889123
+The Hobbit,Adventure,6.8,1999,88,111500
+Batman Begins,Animation,8.1,2013,134,872553
+The Prestige,Action,7.0,1987,89,562918
+The Social Network,Comedy,6.2,2015,164,718397
+Parasite,Drama,7.8,2017,141,621567
+Dangal,Sci-Fi,8.1,2001,110,1256065
+3 Idiots,Action,5.7,2002,156,601391
+PK,Thriller,7.6,1999,162,611154
+Bahubali,Animation,5.0,2006,83,1303613
+KGF,Comedy,9.1,2010,117,1355126
+RRR,Thriller,9.2,2022,85,1253358
+Drishyam,Sci-Fi,9.1,2006,149,33736
+Kantara,Sci-Fi,9.2,1993,159,547235
+Pushpa,Sci-Fi,5.7,2021,117,139332
+John Wick,Action,6.6,2020,80,1000373
+Mission Impossible,Comedy,6.9,2013,142,1355398
+Skyfall,Drama,6.1,1996,163,186288
+Deadpool,Action,6.6,1997,87,546582
+Logan,Action,8.5,2013,138,537748
+Inside Out,Adventure,5.0,1988,141,415665
+Zootopia,Comedy,8.5,2010,152,742568
+Minions,Adventure,7.1,2005,124,1439124
+Cars,Action,5.6,1995,157,960018
+Brave,Action,7.8,1985,132,102609
+Soul,Adventure,6.4,2017,101,1042299
+Luca,Sci-Fi,6.0,1988,127,522796
+Encanto,Animation,9.3,2004,153,365825
+Frozen 2,Thriller,9.3,2002,165,1381268
+Mulan,Action,7.0,1994,143,609779
+Aladdin,Comedy,6.4,1987,172,973599
+Cinderella,Sci-Fi,7.2,1995,130,255313
+Maleficent,Adventure,8.9,2003,106,624474
+Hulk,Action,5.0,1994,159,1340472
+Thor,Animation,5.1,2023,174,1405125
+Ant-Man,Sci-Fi,8.2,2000,145,1369813
+Doctor Strange,Adventure,6.6,2021,172,1227100
+Black Widow,Drama,7.6,2021,172,1217472
+Captain Marvel,Animation,5.7,1989,130,1493907
+Scream,Comedy,8.8,2005,110,1484659
+IT,Adventure,9.0,1987,144,1106695
+Annabelle,Thriller,8.0,2002,169,1007485
+Conjuring,Action,8.5,2009,179,587588
+Despicable Me,Drama,7.0,1994,127,828977
+Madagascar,Thriller,6.3,2018,166,1164702
+Kung Fu Panda,Comedy,7.6,1991,145,1067304
+Hotel Transylvania,Action,7.6,2008,172,1010044
+Megamind,Adventure,5.7,2021,164,866514
+The Croods,Animation,5.3,1987,112,817806
+Sing,Thriller,7.3,2018,115,668138
+Bolt,Action,9.3,2015,167,1294122
+Inside Man,Drama,9.0,1988,166,380873
+Sherlock Holmes,Thriller,5.1,2023,92,1483823
+Now You See Me,Adventure,6.8,2017,177,194429
+The Revenant,Action,5.4,2014,162,738610
+Gravity,Comedy,7.8,1996,168,867311
+Martian,Drama,9.0,2012,180,635800
+Tenet,Adventure,9.2,2014,154,96530
+Oppenheimer,Animation,6.0,2007,149,1463451
+Barbie,Sci-Fi,7.7,1994,172,714129
+Dune,Thriller,7.7,2013,86,1281285
+Creed,Drama,5.4,1991,94,1384519
+Rocky,Drama,6.7,2012,129,77808
+King Kong,Thriller,9.2,2013,88,740608
+Godzilla,Sci-Fi,6.3,2014,81,1068936
+Terminator,Animation,6.9,2003,145,501879
+RoboCop,Thriller,9.5,2004,126,459421
+Alien,Comedy,8.9,2002,167,1089902
+Predator,Adventure,7.2,1991,150,1280262
+The Nun,Sci-Fi,6.8,2000,104,177597
+Smile,Action,6.3,2017,104,271121
+Lights Out,Comedy,9.0,1988,177,1433089
+Movie_1,Thriller,5.5,2008,110,429977
+Movie_2,Thriller,6.3,2020,131,1107748
+Movie_3,Comedy,6.3,2014,115,18872
